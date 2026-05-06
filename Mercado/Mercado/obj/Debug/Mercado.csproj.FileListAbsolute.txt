@@ -1,0 +1,7 @@
+C:\Users\Pedro.hbaraujo5\source\repos\Mercado\Mercado\bin\Debug\Mercado.exe.config
+C:\Users\Pedro.hbaraujo5\source\repos\Mercado\Mercado\bin\Debug\Mercado.exe
+C:\Users\Pedro.hbaraujo5\source\repos\Mercado\Mercado\bin\Debug\Mercado.pdb
+C:\Users\Pedro.hbaraujo5\source\repos\Mercado\Mercado\obj\Debug\Mercado.csproj.AssemblyReference.cache
+C:\Users\Pedro.hbaraujo5\source\repos\Mercado\Mercado\obj\Debug\Mercado.csproj.CoreCompileInputs.cache
+C:\Users\Pedro.hbaraujo5\source\repos\Mercado\Mercado\obj\Debug\Mercado.exe
+C:\Users\Pedro.hbaraujo5\source\repos\Mercado\Mercado\obj\Debug\Mercado.pdb
